@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yichen Liu</title>
+  <meta name="author" content="Yichen Liu">
+  <meta name="description" content="Yichen Liu — Ph.D. student in Computer Science at the University of Minnesota, working on data systems problems in machine learning pipelines.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231772d0'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='white'>YL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+
+    <header class="intro">
+      <div class="intro-text">
+        <p>
+          I am a Ph.D. student in Computer Science at the University of Minnesota, Twin Cities,
+          advised by Prof. <a href="https://www-users.cse.umn.edu/~cge/">Chang Ge</a>. Before that, I received my B.S. in Computer Science
+          and Technology from the Southern University of Science and Technology (SUSTech) in 2025.
+        </p>
+        <p>
+          My research focuses on solving data systems problems in machine learning pipelines
+          to better support ML systems.
+        </p>
+        <p class="links">
+          <a href="#" class="email" data-user="liu03489" data-domain="umn.edu">liu03489 [at] umn [dot] edu</a> &nbsp;/&nbsp;
+          <!-- <a href="cv.pdf">CV</a> &nbsp;/&nbsp; -->
+          <!-- <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a> &nbsp;/&nbsp; -->
+          <a href="https://github.com/Lycnkd">GitHub</a>
+        </p>
+      </div>
+      <div class="intro-photo">
+        <!-- Drop a square headshot at images/profile.jpg; the initials show until then. -->
+        <img src="images/profile.jpg" alt="Yichen Liu" onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+        <div class="photo-fallback" hidden aria-hidden="true">YL</div>
+        <h1 class="name">Yichen Liu</h1>
+        <p class="affil">
+          Ph.D. Student in Computer Science<br>
+          University of Minnesota, Twin Cities<br>
+          Minneapolis, MN
+        </p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Publications</h2>
+
+      <div class="pub">
+        <img class="pub-thumb" src="images/wsdm27_overview.png" alt="">
+        <div class="pub-body">
+        <span class="pub-title">Understanding Embedding-Centric AI Pipelines: An Experimental Study of Similarity, Reuse, and Ranking</span>
+        <br>
+        <strong>Yichen Liu</strong>, Guohui Guan, Chang Ge
+        <br>
+        WSDM 2027
+        </div>
+      </div>
+
+      <div class="pub">
+        <img class="pub-thumb" src="images/cvpr26_easy2hard.png" alt="">
+        <div class="pub-body">
+        <span class="pub-title">Easy2Hard: From Partially to Fully Unmatched Modalities as Negative Samples in Contrastive Learning</span>
+        <br>
+        Zhicheng Yang, <strong>Yichen Liu</strong>, Chang Ge, Xiaopeng Jiang
+        <br>
+        CVPR 2026
+        <br>
+        <a href="https://xlab.siu.edu/wp-content/uploads/2026/04/Easy2Hard___CVPR_26.pdf">Paper</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Experience</h2>
+
+      <div class="exp">
+        <div class="exp-head">
+          <strong>University of Minnesota, Twin Cities</strong>
+          <span class="date">Fall 2026 &ndash; present</span>
+        </div>
+        <div class="exp-role">Graduate Research Assistant, advised by Prof. Chang Ge</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Teaching</h2>
+
+      <div class="exp">
+        <div class="exp-head">
+          <strong>University of Minnesota, Twin Cities</strong>
+          <span class="date">Fall 2025 &ndash; present</span>
+        </div>
+        <div class="exp-role">Teaching Assistant</div>
+        <ul>
+          <li>CSCI 4041: Algorithms and Data Structures &mdash; Spring 2026</li>
+          <li>CSCI 5707: Principles of Database Systems &mdash; Fall 2025</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul class="edu">
+        <li>
+          <span class="edu-where"><strong>University of Minnesota, Twin Cities</strong> &mdash; Ph.D. in Computer Science</span>
+          <span class="date">2025 &ndash; present</span>
+        </li>
+        <li>
+          <span class="edu-where"><strong>Southern University of Science and Technology</strong> &mdash; B.S. in Computer Science and Technology</span>
+          <span class="date">2021 &ndash; 2025</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Last updated November 2026 &middot; Design inspired by <a href="https://jonbarron.info/">Jon Barron</a>.
+    </footer>
+
+  </main>
+  <script>
+    // Assemble the address only on click so it never appears verbatim in the HTML.
+    document.querySelectorAll('a.email').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        window.location.href = 'mailto:' + a.dataset.user + '@' + a.dataset.domain;
+      });
+    });
+  </script>
+</body>
+</html>

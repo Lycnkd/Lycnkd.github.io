@@ -1,0 +1,215 @@
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #666666;
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --rule: #e6e6e6;
+  --fallback-bg: #e8f0fa;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181c;
+    --text: #e4e4e4;
+    --muted: #9a9a9a;
+    --link: #5aa2f0;
+    --link-hover: #f5a54a;
+    --rule: #2c2f35;
+    --fallback-bg: #22303f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+a:hover, a:focus { color: var(--link-hover); }
+
+.page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 20px 32px;
+}
+
+/* ---- intro ---- */
+
+.intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.intro-text { flex: 1 1 0; min-width: 0; }
+
+.name {
+  margin: 16px 0 0;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.intro-text p { margin: 0 0 14px; }
+
+.affil {
+  margin: 6px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.links {
+  margin-top: 18px !important;
+}
+
+.intro-photo {
+  flex: 0 0 250px;
+  margin-top: 7px; /* line up with the cap height of the bio's first line */
+}
+
+.intro-photo img,
+.photo-fallback {
+  display: block;
+  width: 150px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.photo-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--fallback-bg);
+  color: var(--link);
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.photo-fallback[hidden], .intro-photo img[hidden] { display: none; }
+
+/* ---- sections ---- */
+
+section { margin-top: 40px; }
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.date {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---- publications ---- */
+
+.pub {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.pub + .pub { margin-top: 24px; }
+
+.pub-thumb {
+  flex: 0 0 200px;
+  width: 200px;
+  height: auto;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.pub-body { flex: 1 1 0; min-width: 0; }
+
+.pub-title { font-weight: 700; }
+
+/* ---- research experience / teaching ---- */
+
+.exp + .exp { margin-top: 18px; }
+
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.exp-role { font-style: italic; }
+
+.exp ul {
+  margin: 6px 0 0;
+  padding-left: 22px;
+}
+.exp li { margin: 4px 0; }
+
+/* ---- education ---- */
+
+.edu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.edu li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 3px 0;
+}
+
+/* ---- footer ---- */
+
+footer {
+  margin-top: 56px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 13px;
+  text-align: right;
+}
+
+/* ---- narrow screens ---- */
+
+@media (max-width: 640px) {
+  .page { padding: 32px 16px 24px; }
+
+  .intro {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+  .intro-photo {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    margin-top: 0;
+  }
+  .intro-photo img,
+  .photo-fallback {
+    width: 112px;
+  }
+  .photo-fallback { font-size: 34px; }
+
+  .pub { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .pub-thumb { flex: none; width: 100%; max-width: 320px; }
+
+  .edu li, .exp-head { flex-direction: column; gap: 0; }
+  .edu li + li { margin-top: 8px; }
+
+  footer { text-align: left; }
+}
