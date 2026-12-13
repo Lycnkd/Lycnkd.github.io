@@ -122,6 +122,8 @@ h2 {
 
 /* ---- news ---- */
 
+.intro-text section { margin-top: 28px; }
+
 .news {
   list-style: none;
   margin: 0;
