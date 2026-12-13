@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lycnkd.github.io/sitemap.xml
